@@ -1,0 +1,15 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# AI Models (rembg downloads these)
+.u2net/
+
+# OS files
+.DS_Store
+Thumbs.db

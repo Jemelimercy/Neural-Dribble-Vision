@@ -1,0 +1,6 @@
+numpy==1.26.4
+opencv-python==4.10.0.84
+mediapipe==0.10.14
+rembg==2.0.72
+pillow==12.1.0
+onnxruntime==1.17.0
